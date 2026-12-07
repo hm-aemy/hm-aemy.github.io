@@ -11,7 +11,7 @@ for current and upcoming European research projects in the area of open source
 chip design tools. If you want to be on the forefront of open source chip design
 tools that lower the barrier of entry and democratize chip design, please apply!
 
-The position is in the E13 pay grade, fixed-term for two years in the first,
+The position is in the E13 pay grade (TV-L), full-time and fixed-term for two years.
 Application deadline: December 3, 2026.
 
 Your tasks include:
