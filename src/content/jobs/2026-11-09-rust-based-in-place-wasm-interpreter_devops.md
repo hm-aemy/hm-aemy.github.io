@@ -9,7 +9,7 @@ contact: simon.mederer@hm.edu
 # Description 
 
 For our research group we are looking for a motivated student to improve our DevOps setup for our
-**Rust**-based in-place **WebAssembly**interpreter for embedded systems.
+**Rust**-based in-place **WebAssembly** interpreter for embedded systems.
 
 WebAssembly is a modern, low-level, assembly-like language with a compact binary format designed 
 for improved application performance in web browsers. It is becoming increasingly popular, since 
@@ -44,7 +44,7 @@ If this topic sounds interesting to you, or if you’ve been inspired and have a
 
 
 # Related Job Openings
-- [https://aemy.cs.hm.edu/open-positions/2026/11/09/rust-based-in-place-wasm-interpreter.html](Improvement of a WebAssembly In-Place Interpreter in Rust)
-- [https://aemy.cs.hm.edu/open-positions/2026/11/09/wasm-application-areas.html](Exploring new Areas of Application for WebAssembly in Embedded Systems)
-- [https://aemy.cs.hm.edu/open-positions/2026/11/09/wasm-smart-cards.html](Development of a WebAssembly-based Smart Card Platform)
-- [https://aemy.cs.hm.edu/open-positions/2026/11/09/shk-rust-based-webassembly.html](Rust and WebAssembly for Secure Embedded Systems)
+- [Improvement of a WebAssembly In-Place Interpreter in Rust](https://aemy.cs.hm.edu/open-positions/2026/11/09/rust-based-in-place-wasm-interpreter.html)
+- [Exploring new Areas of Application for WebAssembly in Embedded Systems](https://aemy.cs.hm.edu/open-positions/2026/11/09/wasm-application-areas.html)
+- [Development of a WebAssembly-based Smart Card Platform](https://aemy.cs.hm.edu/open-positions/2026/11/09/wasm-smart-cards.html)
+- [Rust and WebAssembly for Secure Embedded Systems](https://aemy.cs.hm.edu/open-positions/2026/11/09/shk-rust-based-webassembly.html)

@@ -49,7 +49,7 @@ If this topic sounds interesting to you, or if you’ve been inspired and have a
 
 
 # Related Job Openings
-- [https://aemy.cs.hm.edu/open-positions/2026/11/09/rust-based-in-place-wasm-interpreter.html](Improvement of a WebAssembly In-Place Interpreter in Rust)
-- [https://aemy.cs.hm.edu/open-positions/2026/11/09/rust-based-in-place-wasm-interpreter_devops.html](DevOps for a WebAssembly In-Place Interpreter in Rust)
-- [https://aemy.cs.hm.edu/open-positions/2026/11/09/wasm-application-areas.html](Exploring new Areas of Application for WebAssembly in Embedded Systems)
-- [https://aemy.cs.hm.edu/open-positions/2026/11/09/shk-rust-based-webassembly.html](Rust and WebAssembly for Secure Embedded Systems)
+- [Improvement of a WebAssembly In-Place Interpreter in Rust](https://aemy.cs.hm.edu/open-positions/2026/11/09/rust-based-in-place-wasm-interpreter.html)
+- [DevOps for a WebAssembly In-Place Interpreter in Rust](https://aemy.cs.hm.edu/open-positions/2026/11/09/rust-based-in-place-wasm-interpreter_devops.html)
+- [Exploring new Areas of Application for WebAssembly in Embedded Systems](https://aemy.cs.hm.edu/open-positions/2026/11/09/wasm-application-areas.html)
+- [Rust and WebAssembly for Secure Embedded Systems](https://aemy.cs.hm.edu/open-positions/2026/11/09/shk-rust-based-webassembly.html)
